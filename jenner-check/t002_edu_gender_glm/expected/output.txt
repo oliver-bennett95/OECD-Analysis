@@ -1,0 +1,173 @@
+                               Reading Score, Gender and Math Score: Test for Parallelism                              1
+                                                                                12:21 Wednesday, December 16, 2026
+
+                                                   The GLM Procedure
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                               Reading Score, Gender and Math Score: Test for Parallelism                              2
+                                                                                12:21 Wednesday, December 16, 2026
+
+                                                   The GLM Procedure
+                                              Dependent Variable: Reading                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   1   23323.0889   23323.0889     21.78    <.0001
+                        Error                  78   83507.2986    1070.6064                    
+                        Corrected Total        79  106830.3875                                 
+
+                                      R-Square  Coeff Var  Root MSE  Reading Mean
+                                      --------  ---------  --------  ------------
+                                      0.218319   6.806589  32.72012      480.7125
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Gender*Math         1  23323.08888  23323.08888     21.78    <.0001
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Gender*Math         1  23323.08888  23323.08888     21.78    <.0001
+
+                                                            Standard                    
+                                Parameter       Estimate       Error   t Value  Pr > |t|
+                                -----------  -----------  ----------  --------  --------
+                                Intercept    463.7579255  5.15536883     89.96    <.0001
+                                Gender*Math    0.0707509  0.01515842      4.67    <.0001
+
+
+                               Reading Score, Gender and Math Score: Test for Parallelism                              3
+                                                                                12:21 Wednesday, December 16, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information    
+
+                                            Class       Levels  Values     
+                                            --------  --------  -----------
+                                            Gender           2  Female Male
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                               Reading Score, Gender and Math Score: Test for Parallelism                              4
+                                                                                12:21 Wednesday, December 16, 2026
+
+                                                   The GLM Procedure
+                                              Dependent Variable: Reading                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   3   91857.2151   30619.0717    155.41    <.0001
+                        Error                  76   14973.1724     197.0154                    
+                        Corrected Total        79  106830.3875                                 
+
+                                      R-Square  Coeff Var  Root MSE  Reading Mean
+                                      --------  ---------  --------  ------------
+                                      0.859842   2.919878  14.03622      480.7125
+
+                          Source             DF    Type I SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Gender              1  16791.01250  16791.01250     85.23    <.0001
+                          Math                1  74964.90137  74964.90137    380.50    <.0001
+                          Gender*Math         1    101.30122    101.30122      0.51    0.4755
+
+                          Source             DF  Type III SS  Mean Square   F Value    Pr > F
+                          -----------  --------  -----------  -----------  --------  --------
+                          Gender              1      4.37192      4.37192      0.02    0.8820
+                          Math                1  74756.99808  74756.99808    379.45    <.0001
+                          Gender*Math         1    101.30122    101.30122      0.51    0.4755
+
+                                                                 Standard                    
+                           Parameter                Estimate        Error   t Value  Pr > |t|
+                           ------------------  -------------  -----------  --------  --------
+                           Intercept           108.0629657 B  27.45472094      3.94    0.0002
+                           Gender Female         5.6774316 B  38.11237933      0.15    0.8820
+                           Gender Male           0.0000000 B            .         .         .
+                           Math                  0.7393931 B   0.05649231     13.09    <.0001
+                           Gender*Math Female    0.0565165 B   0.07881670      0.72    0.4755
+                           Gender*Math Male      0.0000000 B            .         .         .
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                               Reading Score, Gender and Math Score: Test for Parallelism                              5
+                                                                                12:21 Wednesday, December 16, 2026
+
+                                                   The GLM Procedure
+                                                Class Level Information    
+
+                                            Class       Levels  Values     
+                                            --------  --------  -----------
+                                            Gender           2  Female Male
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+
+                               Reading Score, Gender and Math Score: Test for Parallelism                              6
+                                                                                12:21 Wednesday, December 16, 2026
+
+                                                   The GLM Procedure
+                                              Dependent Variable: Reading                      
+
+                                                        Sum of                                 
+                        Source                 DF      Squares  Mean Square   F Value    Pr > F
+                        ---------------  --------  -----------  -----------  --------  --------
+                        Model                   2   91755.9139   45877.9569    234.34    <.0001
+                        Error                  77   15074.4736     195.7724                    
+                        Corrected Total        79  106830.3875                                 
+
+                                      R-Square  Coeff Var  Root MSE  Reading Mean
+                                      --------  ---------  --------  ------------
+                                      0.858893   2.910652  13.99187      480.7125
+
+                            Source          DF    Type I SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Gender           1  16791.01250  16791.01250     85.77    <.0001
+                            Math             1  74964.90137  74964.90137    382.92    <.0001
+
+                            Source          DF  Type III SS  Mean Square   F Value    Pr > F
+                            --------  --------  -----------  -----------  --------  --------
+                            Gender           1  21576.28750  21576.28750    110.21    <.0001
+                            Math             1  74964.90137  74964.90137    382.92    <.0001
+
+                                                              Standard                    
+                             Parameter           Estimate        Error   t Value  Pr > |t|
+                             -------------  -------------  -----------  --------  --------
+                             Intercept      93.99854772 B  19.15012015      4.91    <.0001
+                             Gender Female  32.91319275 B   3.13514310     10.50    <.0001
+                             Gender Male     0.00000000 B            .         .         .
+                             Math            0.76842785     0.03926900     19.57    <.0001
+
+ NOTE: The X'X matrix has been found to be singular, and a generalized inverse was used to solve the normal equations.
+       Terms whose estimates are followed by the letter 'B' are not uniquely estimable.
+
+
+                               Reading Score, Gender and Math Score: Test for Parallelism                              7
+                                                                                12:21 Wednesday, December 16, 2026
+
+                                                   The GLM Procedure
+                                                  Least Squares Means                      
+
+                                                                         H0:LSMean1=LSMean2
+                                           Reading   Standard                              
+                             Gender         LSMEAN      Error  Pr > |t|            Pr > |t|
+                             --------  -----------  ---------  --------  ------------------
+                             Female    497.1690964  2.2145960    <.0001              <.0001
+                             Male      464.2559036  2.2145960    <.0001                    
+
+
+                               Reading Score, Gender and Math Score: Test for Parallelism                              8
+                                                                                12:21 Wednesday, December 16, 2026
+
+                    Obs    _NAME_     Gender     LSMEAN     STDERR    NUMBER        COV1        COV2
+
+                     1     Reading    Female    497.169    2.21460       1       4.90444    -0.01013
+                     2     Reading    Male      464.256    2.21460       2      -0.01013     4.90444
+

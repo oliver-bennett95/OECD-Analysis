@@ -1,0 +1,47 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data testscores;
+5          input location $ Gender Reading Math;
+6          datalines;
+87         ;
+
+NOTE: The data set WORK.TESTSCORES has 80 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+88         proc sgplot data=testscores;
+89         	title 'Math Score as a Confounding Factor Related to Reading Score' ;
+90         	reg x= Reading y=Math / Group = Gender;
+91         run;
+NOTE: Listing image output written to ./ods_output/sgplot.svg.
+NOTE: PROCEDURE SGPLOT used (Total process time):
+      real time           0.16 seconds
+      cpu time            0.14 seconds
+      
+
+92         proc anova data=testscores;
+93         	class gender;
+94         	model reading = gender;
+95         	means gender;
+96         run;
+97
+98         proc reg data=testscores;
+NOTE: PROCEDURE ANOVA used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+99         	title 'Regression Analysis Reading Score by Math Score';
+100        	model Reading = Math;
+101        	plot Reading*Math;
+102        run;
+103
+NOTE: PROCEDURE REG used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

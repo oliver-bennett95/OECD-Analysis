@@ -1,0 +1,35 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          data rmdata;
+5          input location $ t1 t2 t3 t4 t5 t6 t7 t8 t9 t10;
+6          datalines;
+59         ;
+
+NOTE: The data set WORK.RMDATA has 52 observations and 11 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+60         proc glm data=rmdata plots=diagnostics;
+61         	title 'RM ANOVA for 10 test periods';
+62         	model t1-t10 = / nouni;
+63         	repeated years profile;
+64         run;
+65         proc glm data=rmdata;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+66            title 'Oneway Repeated Measures with GLM: Fertility';
+67            model T1-T10 = / nouni;
+68            repeated years 10 (1 2 3 4 5 6 7 8 9 10) polynomial / summary printe;
+69         run;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+

@@ -1,0 +1,64 @@
+                              Math Score as a Confounding Factor Related to Reading Score                              1
+                                                                                12:21 Wednesday, December 16, 2026
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information   
+
+                                              Class       Levels  Values  
+                                              --------  --------  --------
+                                              Gender           2  0 1     
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                              Dependent Variable: Reading
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    Gender                   1      16791.0125      16791.0125      14.55     0.0003
+                    Error                   78      90039.3750       1154.3510
+                    Corrected Total         79     106830.3875
+
+                                  R-Square: 0.1572  Root MSE: 33.9757  Mean: 480.7125
+
+
+                                   Level of                ---------Reading---------
+                                   Gender                N         Mean      Std Dev
+
+                                   0                    40     466.2250      32.4096
+                                   1                    40     495.2000      35.4728
+
+
+
+                                    Regression Analysis Reading Score by Math Score                                    2
+                                                                                12:21 Wednesday, December 16, 2026
+
+                                                   The REG Procedure
+                                                     Model: MODEL1                                                      
+                                              Dependent Variable: Reading                                               
+
+                                         Number of Observations Read        80
+                                         Number of Observations Used        80
+
+                                                  Analysis of Variance                       
+
+                                                       Sum of     Mean
+                           Source                 DF   Squares     Square   F Value    Pr > F
+                           ---------------  --------  --------  ---------  --------  --------
+                           Model                   1     70180      70180    149.36    <.0001
+                           Error                  78     36651  469.88155                    
+                           Corrected Total        79    106830                               
+
+                               Root MSE            21.67675    R-Square            0.6569
+                               Dependent Mean     480.71250    Adj R-Sq            0.6525
+                               Coeff Var            4.50930
+
+                                                  Parameter Estimates                     
+
+                                                   Parameter  Standard                    
+                              Variable         DF   Estimate     Error   t Value  Pr > |t|
+                              ---------  --------  ---------  --------  --------  --------
+                              Intercept         1  123.20630  29.35334      4.20    <.0001
+                              Math              1    0.74196   0.06071     12.22    <.0001
+

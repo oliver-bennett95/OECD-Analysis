@@ -1,0 +1,18 @@
+{
+  "_captured_at": "2026-12-16T12:21:44.867655Z",
+  "_captured_run_id": "r_52decb8d0d2a42a19ec01128fd436378",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.TWOWAY has 100 observations and 3 variables.",
+    "NOTE: PROCEDURE ANOVA used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

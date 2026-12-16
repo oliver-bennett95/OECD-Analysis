@@ -1,0 +1,138 @@
+                                                   The Jenner System            12:21 Wednesday, December 16, 2026     1
+
+
+                                                  The ANOVA Procedure
+                                                Class Level Information           
+
+                                      Class       Levels  Values                  
+                                      --------  --------  ------------------------
+                                      crop             4  MAIZE RICE SOYBEAN WHEAT
+                                      location         3  ARG AUS BRA             
+
+                                         Number of Observations Read       100
+                                         Number of Observations Used       100
+
+                                              Dependent Variable: hectare
+
+                    Source                  DF  Sum of Squares     Mean Square    F Value     Pr > F
+                    --------------------------------------------------------------------------------
+                    location                 2         64.0381         32.0190     117.71     <.0001
+                    crop                     3        409.4459        136.4820     501.75     <.0001
+                    location*crop            4        215.9916         53.9979     198.51     <.0001
+                    Error                   90         24.4810          0.2720
+                    Corrected Total         99        713.9565
+
+                                    R-Square: 0.9657  Root MSE: 0.5215  Mean: 4.4097
+
+
+                                    Tukey's Studentized Range (HSD) Test for hectare
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       90
+                                Error Mean Square                              0.272011
+                                Critical Value of Studentized Range            3.37021
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                  Difference
+                                     location        Between     Simultaneous 95%
+                                     Comparison        Means     Confidence Limits
+
+                                 AUS - ARG        0.8538       0.5758       1.1317  ***
+                                 AUS - BRA        2.1851       1.8447       2.5255  ***
+                                 ARG - AUS       -0.8538      -1.1317      -0.5758  ***
+                                 ARG - BRA        1.3313       0.9909       1.6717  ***
+                                 BRA - AUS       -2.1851      -2.5255      -1.8447  ***
+                                 BRA - ARG       -1.3313      -1.6717      -0.9909  ***
+
+
+                                               t Tests (LSD) for hectare
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       90
+                                Error Mean Square                              0.272011
+                                Critical Value of t                            1.98667
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                  Difference
+                                     location        Between            95%
+                                     Comparison        Means     Confidence Limits
+
+                                 AUS - ARG        0.8538       0.6221       1.0854  ***
+                                 AUS - BRA        2.1851       1.9013       2.4688  ***
+                                 ARG - AUS       -0.8538      -1.0854      -0.6221  ***
+                                 ARG - BRA        1.3313       1.0476       1.6151  ***
+                                 BRA - AUS       -2.1851      -2.4688      -1.9013  ***
+                                 BRA - ARG       -1.3313      -1.6151      -1.0476  ***
+
+
+                                    Tukey's Studentized Range (HSD) Test for hectare
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       90
+                                Error Mean Square                              0.272011
+                                Critical Value of Studentized Range            3.70197
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                      Difference
+                                  crop                   Between     Simultaneous 95%
+                                  Comparison               Means     Confidence Limits
+
+                             MAIZE   - RICE          0.8224       0.4283       1.2165  ***
+                             MAIZE   - WHEAT         4.4025       4.0083       4.7966  ***
+                             MAIZE   - SOYBEAN       4.6342       4.2025       5.0659  ***
+                             RICE    - MAIZE        -0.8224      -1.2165      -0.4283  ***
+                             RICE    - WHEAT         3.5801       3.2276       3.9326  ***
+                             RICE    - SOYBEAN       3.8118       3.4177       4.2059  ***
+                             WHEAT   - MAIZE        -4.4025      -4.7966      -4.0083  ***
+                             WHEAT   - RICE         -3.5801      -3.9326      -3.2276  ***
+                             WHEAT   - SOYBEAN       0.2317      -0.1624       0.6259
+                             SOYBEAN - MAIZE        -4.6342      -5.0659      -4.2025  ***
+                             SOYBEAN - RICE         -3.8118      -4.2059      -3.4177  ***
+                             SOYBEAN - WHEAT        -0.2317      -0.6259       0.1624
+
+
+                                               t Tests (LSD) for hectare
+
+                                Alpha                                          0.05
+                                Error Degrees of Freedom                       90
+                                Error Mean Square                              0.272011
+                                Critical Value of t                            1.98667
+
+                            Comparisons significant at the 0.05 level are indicated by ***.
+
+                                                      Difference
+                                  crop                   Between            95%
+                                  Comparison               Means     Confidence Limits
+
+                             MAIZE   - RICE          0.8224       0.5233       1.1215  ***
+                             MAIZE   - WHEAT         4.4025       4.1033       4.7016  ***
+                             MAIZE   - SOYBEAN       4.6342       4.3065       4.9619  ***
+                             RICE    - MAIZE        -0.8224      -1.1215      -0.5233  ***
+                             RICE    - WHEAT         3.5801       3.3125       3.8476  ***
+                             RICE    - SOYBEAN       3.8118       3.5127       4.1109  ***
+                             WHEAT   - MAIZE        -4.4025      -4.7016      -4.1033  ***
+                             WHEAT   - RICE         -3.5801      -3.8476      -3.3125  ***
+                             WHEAT   - SOYBEAN       0.2317      -0.0674       0.5309
+                             SOYBEAN - MAIZE        -4.6342      -4.9619      -4.3065  ***
+                             SOYBEAN - RICE         -3.8118      -4.1109      -3.5127  ***
+                             SOYBEAN - WHEAT        -0.2317      -0.5309       0.0674
+
+
+                           Level of         Level of                ---------hectare---------
+                           location         crop                  N         Mean      Std Dev
+
+                           ARG              MAIZE                10       6.9620       0.7516
+                           ARG              RICE                 10       4.4949       0.2188
+                           ARG              SOYBEAN              10       2.8627       0.3198
+                           ARG              WHEAT                10       3.0181       0.3016
+                           AUS              MAIZE                10       6.8459       0.8555
+                           AUS              RICE                 10      10.2657       0.8703
+                           AUS              SOYBEAN              10       1.6768       0.2115
+                           AUS              WHEAT                10       1.9643       0.2838
+                           BRA              RICE                 10       3.4841       0.4536
+                           BRA              WHEAT                10       2.5221       0.3060
+
+

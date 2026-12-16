@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_edu_reading_math",
+  "source_file": "edu1.sas",
+  "source_blob_sha": "9166caeb6e1c7a31cd9f9ee6eb8bb2489deb8e4c",
+  "source_commit": "0594de93d9db0a3648e6f46d84154677b4ef044a",
+  "notes": "edu1.sas unmodified: scatter/regression by gender, one-way ANOVA, PROC REG of Reading on Math; 100-row cap in autoexec"
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_edu_gender_glm",
+  "source_file": "edu2.sas",
+  "source_blob_sha": "44cc0b75202b9628850140908f6e3d11170722ea",
+  "source_commit": "0594de93d9db0a3648e6f46d84154677b4ef044a",
+  "notes": "edu2.sas unmodified: GLM parallelism test and adjusted means; autoexec defines the sex. format the script references"
+}

@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-16T12:21:44.844957Z",
+  "_captured_run_id": "r_13d7cbe0b872492bab55d9c302f7dd9d",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: PROCEDURE FORMAT used (Total process time):",
+    "NOTE: The data set WORK.TESTSCORES has 80 observations and 4 variables.",
+    "NOTE: There were 80 observations read from the data set WORK.TESTSCORES."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

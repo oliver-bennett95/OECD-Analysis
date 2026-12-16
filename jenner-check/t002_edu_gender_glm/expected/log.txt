@@ -1,0 +1,85 @@
+1          /* cap input rows for the captured run */
+2          options obs=100;
+NOTE: Option OBS changed to 100.
+3
+4          /* sex. is not defined in the repo; supply it so the script's own format reference resolves */
+5          proc format;
+6            value sex 0='Male' 1='Female';
+7          run;
+NOTE: Format SEX has been output.
+NOTE: PROCEDURE FORMAT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+8
+9          data testscores;
+10         input location $ Gender Reading Math;
+11         format Gender sex.;
+12         datalines;
+93         ;
+
+NOTE: The data set WORK.TESTSCORES has 80 observations and 4 variables.
+NOTE: DATA statement used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+94         proc sort;
+95         	by Gender;
+96         proc glm data=testscores;
+NOTE: There were 80 observations read from the data set WORK.TESTSCORES.
+NOTE: The data set WORK.TESTSCORES has 80 observations and 4 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+97         	title 'Reading Score, Gender and Math Score: Test for Parallelism';
+98         	model Reading = Gender*Math/ solution;
+99         run;
+100
+101        proc sort;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+102        	by Gender;
+103        proc glm data=testscores;
+NOTE: There were 80 observations read from the data set WORK.TESTSCORES.
+NOTE: The data set WORK.TESTSCORES has 80 observations and 4 variables.
+NOTE: PROCEDURE SORT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+104        	class Gender;
+105        	model Reading = Gender Math Gender*Math/ solution;
+106        run;
+107
+108        proc glm data=testscores;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+109        	class Gender;
+110        	model Reading = Gender Math / solution;
+111        	lsmeans gender / stderr pdiff cov out=adjmeans;
+112        run;
+113        proc print data = adjmeans;
+NOTE: PROCEDURE GLM used (Total process time):
+      real time           0.01 seconds
+      cpu time            0.01 seconds
+      
+
+114        run;
+
+NOTE: There were 2 observations read from the data set WORK.ADJMEANS.
+NOTE: PROCEDURE PRINT used (Total process time):
+      real time           0.00 seconds
+      cpu time            0.00 seconds
+      
+
+115

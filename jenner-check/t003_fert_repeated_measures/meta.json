@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_fert_repeated_measures",
+  "source_file": "fert2.sas",
+  "source_blob_sha": "89d8bcd57aae65142845d8d803db35f241f54b54",
+  "source_commit": "0594de93d9db0a3648e6f46d84154677b4ef044a",
+  "notes": "fert2.sas unmodified: repeated-measures GLM on 10 fertility periods"
+}

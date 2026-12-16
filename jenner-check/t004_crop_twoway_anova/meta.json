@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_crop_twoway_anova",
+  "source_file": "crop2.sas",
+  "source_blob_sha": "713de856c361e6c076ab43bc3794142f03c69618",
+  "source_commit": "0594de93d9db0a3648e6f46d84154677b4ef044a",
+  "notes": "crop2.sas data step and PROC ANOVA (location*crop with LSD/Tukey means) only; the SGPLOT step is left out"
+}
